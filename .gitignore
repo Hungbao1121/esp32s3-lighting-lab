@@ -1,0 +1,35 @@
+# Per-device configuration and secrets
+lighting_config.h
+.env
+.env.*
+*.key
+*.pem
+# ESP-IDF / generated binaries
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+*.elf
+*.map
+*.bin
+*.o
+# GUI and local tools
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+logs/
+*.log
+*.csv
+last_id.txt
+*.tmp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Keep original media, release assets and archives outside Git
+*.zip
+*.mov
+*.mp4
+*.mkv
+*.avi
